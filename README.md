@@ -13,3 +13,6 @@ The most difficult part of this project is the Kernel. I have zero experience ma
 Storage is also an easy thing to figure out, since I am already familiar with Linux and how it deals with storage I figured I will just stick with ext4. Not only is ext4 already proven but if I can get Steam to work then I already know that Steam can read ext4 for libraries pretty easily.
 
 My nightmare and the topic I still have not gotten to is display drivers. Eventually I need to be able to see right? Well it seems right now that I will go with some form of built in Vulkan support. Don't ask me how cause I haven't gotten that far yet.
+
+Update February 24, 2026 - 2:19 CST
+For compatability I have decided to go with a Linux kernel. This will solve all my issues, sortof, in terms of drivers and all.
